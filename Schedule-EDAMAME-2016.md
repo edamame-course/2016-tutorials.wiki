@@ -1,0 +1,167 @@
+##Please note:  The schedule is currently being finalized for #EDAMAME2016.  All is subject to change.
+
+#Schedule EDAMAME 2016
+* [10 July 2016](#21) <br>
+* [11 July 2016](#22) <br>
+* [12 July 2016](#23) <br>
+* [13 July 2016](#24) <br>
+* [14 July 2016](#25) <br>
+* [15 July 2016](#26) <br>
+* [16 July 2016](#27) <br>
+* [17 July 2016](#28) <br>
+* [18 July 2016](#29) <br>
+* [19 July 2016](#30) <br>
+* [20 July 2016](#01) <br>
+
+#### <a name="21"></a> Sunday 10 July 2016
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 15:00     | Check in after 3 pm | Front Desk at McCrary Dining Hall |
+| 19:00 | Meet & Greet (optional)     |    Carriage House Classroom |
+Enjoy the summer solstice at the lake!
+
+#### <a name="22"></a> Monday 11 July 2016
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00     | Breakfast | McCrary Dining Hall |
+| 09:00      | Welcome & Introductions     |  Carriage House Classroom |
+| 09:30 | _Assessment_: Front-end (STEM Ed, LLC)    | Carriage House Classroom   |
+| 10:00 | _Lecture_: Overview of microbial ecology and tutorial dataset (Ashley)   | Carriage House Classroom   |
+| 10:30 | _Break_  | GO OUTSIDE!   |
+| 10:45 | [_Discussion/Group Exercise_: Experimental Design](INSERT LINK) (Adina) <br> Co-Instructor TBD, Scribe: TBD   | Carriage House Classroom   |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:00 | [_Tutorial_: Introduction to the Shell and cloud computing with EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-introduction_to_the_shell.md) (Tracy) <br> Co-Instructor TBD, Scribe: TBD   | Carriage House Classroom   |
+| 14:30 | Break  | SUNSHINE! |
+| 14:45 | [_Tutorial_: Transferring data to the AMI](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md) (Tracy)<br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom |
+| 15:15 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Tracy)<br> Co-Instructor TBD, Scribe: TBD | Carriage House Classroom   |
+| 16:00 | Afternoon Break   | Frolic in nature  |
+| 18:00 | Dinner  | McCrary Dining Hall   |
+| 20:00 | Lightning get-to-know-you presentations | Carriage House Classroom   |
+
+#### <a name="23"></a> Tuesday 12 July 2016
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00     | Breakfast | McCrary Dining Hall |
+| 09:00 | _Discussion/Lecture:_ Computing workflows for biologists (Ashley)    | Carriage House Classroom   |
+| 09:30 | _Tutorial:_ Intro to [GitHub](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md) (ShadeLab Student)  | Carriage House Classroom   |
+| 10:30 | Break  | Carriage House Classroom   |
+| 11:00 | Continue with GitHub (ShadeLab Student)| Carriage House Classroom   |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:15 | [_Lecture_: Overview of amplicon analysis](INSERT LINK) (Ashley)<br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom   |
+| 14:00 | [_Tutorial_: Quality checking your (Illumina) data - plus Automation](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md) (Siobhan) <br> Co-Instructor Jin?, Scribe: Fan?   | Carriage House Classroom   |
+| 15:00 | [_Lecture_: Comparative and within-sample diversity](INSERT LINK) (Ashley)<br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom   |
+| 16:00 | _Break_  | Fresh air, coffee!   |
+| 18:00 | Dinner  | McCrary Dining Hall   |
+| 20:00 | _Keynote Lecture:_ TBD | Carriage House Classroom   |
+
+#### <a name="24"></a>  Wednesday 13 July 2016 -  Amplicon Festival Day!
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00     | Breakfast | McCrary Dining Hall |
+| 09:00      | [_Parallel Tutorials:_ [QIIME] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md) (Ashley) and [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss and Tracy) |  Carriage House Classroom |
+| 10:30 | _Break_  | Tea and coffee, please   |
+| 10:45 | [_Tutorial:_ Continue amplicon analysis] | Carriage House Classroom   |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:15 | [_Tutorial:_ Continue amplicon analysis)  | Carriage House Classroom   |
+| 16:00 | Afternoon Break   | Swim! |
+| 18:00 | Dinner  | McCrary Dining Hall   |
+| 20:00 | _Guest Lecture:_ Pat Schloss, University of Michigan | Carriage House Classroom   |
+| 21:30 | Evening firepit | outside Carriage House   |
+
+#### <a name="25"></a> Thursday 14 July 2016  R Day
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00 | Breakfast | McCrary Dining Hall |
+| 09:30 | [_Tutorial:_ Introduction to ecological analysis in R](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) (Stuart)  <br> Co-Instructor Ashley; Scribe: TBD  |  Carriage House Classroom |
+| 10:30 | _Break_  | Yes!  |
+|10:45 | [_Tutorial:_ More R](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) (Stuart) <br> Co-Instructor Ashley;  Scribe: TBD  | Carriage House Classroom   |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:15 | _Tutorial:_ [Even more R!](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-27-Jones_R.md) [R script](https://github.com/edamame-course/2015-tutorials/blob/master/Jones_R_2015/mvExercise2015.R) (Stuart) <br> Co-Instructor Ashley; Scribe: TBD   | Carriage House Classroom   |
+| 16:00 | Afternoon Break   | Volunteers needed to plan BBQ dinner |
+| 18:00 | Dinner: BBQ  | Near Carriage House |
+| 20:00 | _Guest Lecture:_ Stuart Jones, University of Notre Dame| Carriage House Classroom   |
+| 21:30 | Evening firepit | outside Carriage House   |
+
+
+#### <a name="26"></a> Friday 15 July 2016 Metagenome Awesomeness Day
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00 | Breakfast | McCrary Dining Hall |
+| 09:00 | _Discussion:_ Metagenomics analyses and workflows (Adina)|
+| 10:30 | _Break_  | Tea and coffee, please   |
+| 10:45 | [_Tutorial:_ metaG Sequencing preprocessing, quality control, and trimming] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md)
+| 11:30 | [_Tutorial:_  metaG Metagenomic assembly] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:15 | [_Tutorial:_ Continue: Counting abundances with mapped reads] (TBD)<br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
+| 15:45 | [_Tutorial:_ Binning Approaches](TBD) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
+| 16:00 | Afternoon Break   | Swim! |
+| 18:00 | Dinner  | McCrary Dining Hall   |
+| 20:00 | _Guest Lecture:_ TBD | Carriage House Classroom   |
+| 21:30 | Evening firepit | outside Carriage House   |
+
+
+ #### <a name="27"></a> Saturday 16 July 2016 More Metagenome awesomeness
+
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00 | Breakfast | McCrary Dining Hall |
+| 09:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) (Tracy)  Co-Instructor TBD, Scribe: TBD   |  Carriage House Classroom |
+| 10:30 | _Break_  | STRETCH  |
+| 10:45 | [_Tutorial:_ Continue: Assessing metagenome assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md) (Adina) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:15 | _Tutorial:_  | Boat Dock   |
+| 14:30 | [_Tutorial:_ TBD] Classroom   |
+| 15:00 | _Guest Lecture:_TBD   | Carriage House Classroom |
+| 16:00 | Afternoon Break   | Hike! |
+| 18:00 | Dinner: Bell's Brewery  | Meet outside McCrary Dining Hall to car pool  |
+
+
+
+#### <a name="28"></a> Sunday 17 July 2016
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 09:30 | Brunch | Carriage House Classroom  |
+| 10:00 | _Guest Lecture:_ Informal Q&A with Jim Tiedje (Michigan State) | Carriage House Classroom   |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:15 | Day of rest and reflection; dinner on your own | As you wish   |
+
+
+#### <a name="29"></a> Monday 18 July 2016
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00 | Breakfast | McCrary Dining Hall |
+| 09:30 | _Lecture/Demo:_ Ribosomal Database Project (Jim Cole, Michigan State - confirmed)    |  Carriage House Classroom |
+| 10:30 | _Break_  | Tea and coffee, please   |
+| 10:45 | [_Tutorial:_ Xander:  assembling targeted genes from metagenomes](new tutorial) (Taylor) Co-instructor: Fan; Scribe: | Carriage House Classroom  |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:15 | _Tutorial:_ Advanced R:  More ecological statistics and visualizations (Ashley) | Carriage House Classroom   |
+| 15:00 | _Independent Study:_ TAs and instructors available | Carriage House Classroom   |
+| 16:00 | Afternoon Break   | Volleyball |
+| 18:00 | Dinner  | McCrary Dining Hall   |
+| 20:00 | _Guest Lecture:_ TBD | Carriage House Classroom   |
+
+
+#### <a name="30"></a> Tuesday 19 July 2016
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00 | Breakfast | McCrary Dining Hall |
+| 09:30 | Automated annotations and databases (Adina) |  Carriage House Classroom |
+| 10:00 | [Demo/Tutorial: Uploading data to and using MG-RAST](insertlink) (Adina's student) | Carriage House Classroom |
+| 10:30 | _Break_  | Tea and coffee, please   |
+| 10:45 | _Summative assessment:_ STEM Ed, LLC| Carriage House Classroom  |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 13:15 | _Panel Discussion:_ Ask all your burning questions about analysis | Carriage House Classroom   |
+| 14:15 | Choose your own adventure! Independent Study with TAs and instructors available | Carriage House Classroom   |
+| 16:00 | Afternoon Break   | Interpretive dance |
+| 18:00 | Dinner  | McCrary Dining Hall   |
+| 20:00 | _Panel Discussion or Guest Lecture or Independent_ TBD  | Carriage House Classroom   |
+
+#### <a name="01"></a> Wednesday 20 July 2016
+| Time       | Activity        | Location  |
+| ------------- |:-------------:| :-----:|
+| 08:00 | Breakfast | McCrary Dining Hall |
+| 09:30 | [_Group exercise:_ Concept maps] (Adina, Ashley) |  Carriage House Classroom |
+| 10:30 | _Break_  | Tea and coffee, please|   |
+| 10:45 | _Group exercise_:(Adina, Ashley)|  |
+| 12:00 | Lunch   | McCrary Dining Hall   |
+| 14:00 | Depart KBS | Check out at Front Desk, McCrary Dining Hall  |

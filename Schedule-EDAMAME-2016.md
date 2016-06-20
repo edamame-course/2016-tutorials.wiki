@@ -52,7 +52,7 @@ Enjoy the summer solstice at the lake!
 | 15:00 | [_Lecture_: Comparative and within-sample diversity](INSERT LINK) (Ashley)<br> Co-Instructor TBD, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | _Break_  | Fresh air, coffee!   |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Keynote Lecture:_ Rich Lenski, Michigan State University | Carriage House Classroom   |
+| 20:00 | Guest lecture TBD | Carriage House Classroom   |
 
 #### <a name="24"></a>  Wednesday 13 July 2016 -  Amplicon Festival Day!
 | Time       | Activity        | Location  |
@@ -138,7 +138,7 @@ Enjoy the summer solstice at the lake!
 | 15:00 | _Independent Study:_ TAs and instructors available | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Guest Lecture:_ TBD | Carriage House Classroom   |
+| 20:00 | _Keynote Lecture:_ Rich Lenski, Michigan State University | Carriage House Classroom   |
 
 
 #### <a name="30"></a> Tuesday 19 July 2016

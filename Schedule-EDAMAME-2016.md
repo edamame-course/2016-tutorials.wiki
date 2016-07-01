@@ -96,7 +96,7 @@ Enjoy the summer solstice at the lake!
 | 15:45 | [_Tutorial:_ Binning Approaches](TBD) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Guest Lecture:_ TBD | Carriage House Classroom   |
+| 20:00 | _Lecture:_ Tracy Teal | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
 
@@ -120,9 +120,9 @@ Enjoy the summer solstice at the lake!
 #### <a name="28"></a> Sunday 17 July 2016
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
-| 09:30 | Brunch | Carriage House Classroom  |
+| 09:30 | Catered Breakfast | Carriage House Classroom  |
 | 10:00 | _Guest Lecture:_ Informal Q&A with Jim Tiedje (Michigan State) | Carriage House Classroom   |
-| 12:00 | Lunch   | McCrary Dining Hall   |
+| 12:00 | Brunch   | McCrary Dining Hall   |
 | 13:15 | Day of rest and reflection; dinner on your own | As you wish   |
 
 
@@ -130,7 +130,7 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:30 | _Lecture/Demo:_ Ribosomal Database Project (Jim Cole, Michigan State - confirmed)    |  Carriage House Classroom |
+| 09:30 | _Lecture/Demo:_ Ribosomal Database Project (Jim Cole, Michigan State)    |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | [_Tutorial:_ Xander:  assembling targeted genes from metagenomes](new tutorial) (Taylor) Co-instructor: Fan; Scribe: | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
@@ -148,9 +148,9 @@ Enjoy the summer solstice at the lake!
 | 09:30 | Automated annotations and databases (Adina) |  Carriage House Classroom |
 | 10:00 | [Demo/Tutorial: Uploading data to and using MG-RAST](insertlink) (Adina's student) | Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Summative assessment:_ STEM Ed, LLC| Carriage House Classroom  |
+| 10:45 | _Demo/lecture_: High Performance Computing (Pat Bills, [ICER](http://icer.msu.edu/) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Panel Discussion:_ Ask all your burning questions about analysis | Carriage House Classroom   |
+| 13:15 | _Summative Assessment:_ | Carriage House Classroom   |
 | 14:15 | Choose your own adventure! Independent Study with TAs and instructors available | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Interpretive dance |
 | 18:00 | Dinner  | McCrary Dining Hall   |

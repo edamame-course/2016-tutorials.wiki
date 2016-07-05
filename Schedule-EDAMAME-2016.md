@@ -93,7 +93,7 @@ Enjoy the summer solstice at the lake!
 | 11:30 | [_Tutorial:_  metaG Metagenomic assembly] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | [_Tutorial:_ Continue: Counting abundances with mapped reads] (TBD)<br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
-| 15:45 | [_Tutorial:_ Binning Approaches](TBD) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
+| 15:45 | [_Tutorial:_ Evaluating Assemblies](TBD) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Lecture:_ Tracy Teal | Carriage House Classroom   |
@@ -107,7 +107,7 @@ Enjoy the summer solstice at the lake!
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) (Tracy)  Co-Instructor TBD, Scribe: TBD   |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
-| 10:45 | [_Tutorial:_ Continue: Assessing metagenome assembly](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-assembling_your_metagenome.md) (Adina) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |
+| 10:45 | [_Tutorial:_ Binning Assemblies](Fan Yang) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_  | Boat Dock   |
 | 14:30 | [_Tutorial:_ TBD] Classroom   |

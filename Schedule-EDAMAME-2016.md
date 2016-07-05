@@ -89,11 +89,11 @@ Enjoy the summer solstice at the lake!
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00 | _Discussion:_ Metagenomics analyses and workflows (Adina)|
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | [_Tutorial:_ metaG Sequencing preprocessing, quality control, and trimming] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md)
-| 11:30 | [_Tutorial:_  metaG Metagenomic assembly] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
+| 10:45 | _Tutorial:_ metaG sequencing preprocessing, quality control, and trimming (Jin Choi) |
+| 11:30 | _Tutorial:_  metaG assembly (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | [_Tutorial:_ Continue: Counting abundances with mapped reads] (TBD)<br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
-| 15:45 | [_Tutorial:_ Evaluating Assemblies](TBD) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
+| 13:15 | _Tutorial:_ Continue: Counting abundances with mapped reads (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
+| 15:45 | _Tutorial:_ Evaluating Assemblies (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | _Lecture:_ Tracy Teal | Carriage House Classroom   |
@@ -107,7 +107,7 @@ Enjoy the summer solstice at the lake!
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) (Tracy)  Co-Instructor TBD, Scribe: TBD   |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
-| 10:45 | [_Tutorial:_ Binning Assemblies](Fan Yang) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |
+| 10:45 | _Tutorial:_ Binning Assemblies (Fan Yang) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_  | Boat Dock   |
 | 14:30 | [_Tutorial:_ TBD] Classroom   |
@@ -146,7 +146,7 @@ Enjoy the summer solstice at the lake!
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:30 | Automated annotations and databases (Adina) |  Carriage House Classroom |
-| 10:00 | [Demo/Tutorial: Uploading data to and using MG-RAST](insertlink) (Adina's student) | Carriage House Classroom |
+| 10:00 | Demo/Tutorial: Using MG-RAST (Fan Yang) | Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Demo/lecture_: High Performance Computing (Pat Bills, [ICER](http://icer.msu.edu/) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |

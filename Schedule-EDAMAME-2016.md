@@ -25,7 +25,7 @@ Enjoy the summer solstice at the lake!
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00      | Welcome & Introductions     |  Carriage House Classroom |
-| 09:30 | _Assessment_: Front-end (STEM Ed, LLC)    | Carriage House Classroom   |
+| 09:30 | _Assessment_: Front-end (Ashley)    | Carriage House Classroom   |
 | 10:00 | _Lecture_: Overview of microbial ecology and tutorial dataset (Ashley)   | Carriage House Classroom   |
 | 10:30 | _Break_  | GO OUTSIDE!   |
 | 10:45 | [_Discussion/Group Exercise_: Experimental Design - INSERT LINK](INSERT LINK) (Adina) <br> Co-Instructor TBD, Scribe: TBD   | Carriage House Classroom   |
@@ -113,7 +113,6 @@ Enjoy the summer solstice at the lake!
 | 18:00 | Dinner: Bell's Brewery or Arcadia | Meet outside McCrary Dining Hall to car pool  |
 
 
-
 #### <a name="28"></a> Sunday 17 July 2016
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
@@ -121,6 +120,7 @@ Enjoy the summer solstice at the lake!
 | 10:00 | _Guest Lecture:_ Informal Q&A with Jim Tiedje (Michigan State) | Carriage House Classroom   |
 | 12:00 | Brunch   | McCrary Dining Hall   |
 | 13:15 | Day of rest and reflection; dinner on your own | As you wish   |
+| 17:00 | BBQ - Please volunteer to help cook or shop! |  Windmill Island |
 
 
 #### <a name="29"></a> Monday 18 July 2016
@@ -131,7 +131,7 @@ Enjoy the summer solstice at the lake!
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | [_Tutorial:_ Xander:  assembling targeted genes from metagenomes](https://github.com/edamame-course/Xander/blob/master/Xander.md) (Taylor) Co-instructor: Fan; Scribe: | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Tutorial:_ Advanced R:  More ecological statistics and visualizations (Ashley) | Carriage House Classroom   |
+| 13:15 | _Tutorial:_ Advanced R:  [More ecological statistics and visualizations]() (Ashley) | Carriage House Classroom   |
 | 15:00 | _Independent Study:_ TAs and instructors available | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball |
 | 18:00 | Dinner  | McCrary Dining Hall   |
@@ -151,7 +151,7 @@ Enjoy the summer solstice at the lake!
 | 14:15 | Choose your own adventure! Independent Study with TAs and instructors available | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Interpretive dance |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Panel Discussion or Guest Lecture or Independent_ TBD  | Carriage House Classroom   |
+| 20:00 | _Panel Discussion_: TAs, instructors, and friends  | Carriage House Classroom   |
 
 #### <a name="01"></a> Wednesday 20 July 2016
 | Time       | Activity        | Location  |
@@ -159,6 +159,6 @@ Enjoy the summer solstice at the lake!
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:30 | [_Group exercise:_ Concept maps] (Adina, Ashley) |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please|   |
-| 10:45 | _Group exercise_:(Adina, Ashley)|  |
+| 10:45 | _Group exercise_: Concept mapping] (Adina, Ashley)|  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 14:00 | Depart KBS | Check out at Front Desk, McCrary Dining Hall  |

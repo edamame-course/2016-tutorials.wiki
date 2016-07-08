@@ -129,7 +129,7 @@ Enjoy the summer solstice at the lake!
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:30 | _Lecture/Demo:_ Ribosomal Database Project (Jim Cole, Michigan State)    |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | [_Tutorial:_ Xander:  assembling targeted genes from metagenomes](new tutorial) (Taylor) Co-instructor: Fan; Scribe: | Carriage House Classroom  |
+| 10:45 | [_Tutorial:_ Xander:  assembling targeted genes from metagenomes](https://github.com/edamame-course/Xander/blob/master/Xander.md) (Taylor) Co-instructor: Fan; Scribe: | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_ Advanced R:  More ecological statistics and visualizations (Ashley) | Carriage House Classroom   |
 | 15:00 | _Independent Study:_ TAs and instructors available | Carriage House Classroom   |

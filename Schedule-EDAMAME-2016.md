@@ -72,7 +72,7 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:30 | _Tutorial:_ Introduction to ecological analysis in R [dataset here]()[map file here]() (Stuart) <br> Co-Instructor Ashley; Scribe: John  |  Carriage House Classroom |
+| 09:30 | _Tutorial:_ Introduction to ecological analysis in R [dataset here](https://github.com/edamame-course/2015-tutorials/blob/master/Jones_R_2015/EDAMAME2015jonesmaterials/otu_table_mc2_w_tax_even4711_CollapseReps_forR.txt)[map file here](https://github.com/edamame-course/2015-tutorials/blob/master/Jones_R_2015/EDAMAME2015jonesmaterials/Centralia_Collapsed_Map_forR.txt) (Stuart) <br> Co-Instructor Ashley; Scribe: John  |  Carriage House Classroom |
 | 10:30 | _Break_  | Yes!  |
 |10:45 | _Tutorial:_ More R (Stuart) <br> Co-Instructor Ashley;  Scribe: John  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |

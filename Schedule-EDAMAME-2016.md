@@ -43,7 +43,7 @@ Enjoy the summer solstice at the lake!
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00 | _Discussion/Lecture:_ Computing workflows for biologists (Ashley)    | Carriage House Classroom   |
-| 09:30 | _Tutorial:_ Intro to [GitHub](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-28-IntroToGitHub.md) (Jackson) <br> Co-Instructor: John, Scribe: Siobhan </br> | Carriage House Classroom   |
+| 09:30 | _Tutorial:_ Intro to [GitHub](https://github.com/edamame-course/Github/blob/master/Tutorial.md) (Jackson) <br> Co-Instructor: John, Scribe: Siobhan </br> | Carriage House Classroom   |
 | 10:30 | Break  | Carriage House Classroom   |
 | 11:00 | Continue with GitHub (John)<br> Co-Instructor: Jackson, Scribe: Siobhan </br>| Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |

@@ -25,7 +25,7 @@ Enjoy the summer solstice at the lake!
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
 | 09:00      | Welcome & Introductions     |  Carriage House Classroom |
-| 09:30 | _Assessment_: Front-end (Ashley)    | Carriage House Classroom   |
+| 09:30 | _Assessment_: [Front-end](http://goo.gl/forms/GZZlB6XIBZUWq68m1) (Ashley)    | Carriage House Classroom   |
 | 10:00 | _Lecture_: Overview of microbial ecology and tutorial dataset (Ashley)   | Carriage House Classroom   |
 | 10:30 | _Break_  | GO OUTSIDE!   |
 | 10:45 | [_Discussion/Group Exercise_: Experimental Design - INSERT LINK](INSERT LINK) (Adina) <br> Co-Instructor TBD, Scribe: TBD   | Carriage House Classroom   |
@@ -147,7 +147,7 @@ Enjoy the summer solstice at the lake!
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Demo/lecture_: High Performance Computing (Pat Bills, [ICER](http://icer.msu.edu/) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Summative Assessment:_ | Carriage House Classroom   |
+| 13:15 | _[Summative Assessment](http://goo.gl/forms/O0swoP75ciYKopdM2)_ | Carriage House Classroom   |
 | 14:15 | Choose your own adventure! Independent Study with TAs and instructors available | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Interpretive dance |
 | 18:00 | Dinner  | McCrary Dining Hall   |

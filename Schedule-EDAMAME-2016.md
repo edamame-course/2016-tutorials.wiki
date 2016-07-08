@@ -96,7 +96,7 @@ Enjoy the summer solstice at the lake!
 | 15:45 | _Tutorial:_ Evaluating Assemblies (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Lecture:_ Tracy Teal | Carriage House Classroom   |
+| 20:00 | _Lecture:_ [Tracy Teal, Data Carpentry](datacarpentry.org) | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
 
@@ -105,15 +105,12 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) (Tracy)  Co-Instructor TBD, Scribe: TBD   |  Carriage House Classroom |
+| 09:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) (Tracy) <br> Co-Instructor Taylor, Scribe: Siobhan </br>   |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
 | 10:45 | _Tutorial:_ Binning Assemblies (Fan Yang) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Tutorial:_  | Boat Dock   |
-| 14:30 | [_Tutorial:_ TBD] Classroom   |
-| 15:00 | _Guest Lecture:_TBD   | Carriage House Classroom |
-| 16:00 | Afternoon Break   | Hike! |
-| 18:00 | Dinner: Bell's Brewery  | Meet outside McCrary Dining Hall to car pool  |
+| 13:00 |  Break / Independent Study / Impromptu Awesomeness in Computing  | Hike! |
+| 18:00 | Dinner: Bell's Brewery or Arcadia | Meet outside McCrary Dining Hall to car pool  |
 
 
 

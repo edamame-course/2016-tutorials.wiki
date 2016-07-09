@@ -17,7 +17,7 @@
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 15:00     | Check in after 3 pm | Front Desk at McCrary Dining Hall |
-| 19:00 | Meet & Greet (optional) - PC users set up MoBaxTerm     |    Carriage House Classroom |
+| 19:00 | Meet & Greet (optional) - PC download and install [MoBaxTerm](http://mobaxterm.mobatek.net/)     |    Carriage House Classroom |
 Enjoy the summer solstice at the lake!
 
 #### <a name="22"></a> Monday 11 July 2016

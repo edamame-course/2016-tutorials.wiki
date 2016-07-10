@@ -1,4 +1,3 @@
-##Please note:  The schedule is currently being finalized for #EDAMAME2016.  All is subject to change.
 
 #Schedule EDAMAME 2016
 * [10 July 2016](#21) <br>
@@ -12,6 +11,9 @@
 * [18 July 2016](#29) <br>
 * [19 July 2016](#30) <br>
 * [20 July 2016](#01) <br>
+
+##Etherpad
+[Here](https://public.etherpad-mozilla.org/p/EDAMAME-2016)
 
 #### <a name="21"></a> Sunday 10 July 2016
 | Time       | Activity        | Location  |

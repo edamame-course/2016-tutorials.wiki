@@ -8,7 +8,9 @@ The 2016 workshop will be held at Kellogg Biological Station from 10-20 July, 20
 * Tutorials organized by Learning Goals - WIP <br>
 * Tutorials organized by [[2016 Schedule|Schedule-EDAMAME-2016]] <br>
 * Course [Etherpad](https://public.etherpad-mozilla.org/p/EDAMAME-2016) <br>
-* [Mendeley Group](https://www.mendeley.com/groups/4688421/edamame/) <br>
+* [Mendeley Group](https://www.mendeley.com/groups/4688421/edamame/) <br>   
+
+
 ***
 ##Overarching Learning Goals
 1.  Increase computing literacy

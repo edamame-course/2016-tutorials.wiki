@@ -1,4 +1,4 @@
-
+## THIS PAGE HAS BROKEN LINKS AND IS BEING UPDATED FROM 2015!  als 10 july 2016
 ##<a name="topic"></a>Tutorials Organized by Learning Goals
 * Computing literacy
  * [Shell] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-introduction_to_the_shell.md)

@@ -7,7 +7,7 @@ The 2016 workshop will be held at Kellogg Biological Station from 10-20 July, 20
 ##Tutorials
 * Tutorials organized by Learning Goals - WIP <br>
 * Tutorials organized by [[2016 Schedule|Schedule-EDAMAME-2016]] <br>
-* Course [Etherpad](https://edamame2016.etherpad.mozilla.org/1)
+* Course [Etherpad](https://public.etherpad-mozilla.org/p/EDAMAME-2016)
 
 ***
 ##Overarching Learning Goals

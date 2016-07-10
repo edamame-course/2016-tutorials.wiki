@@ -28,7 +28,7 @@ Enjoy the summer solstice at the lake!
 | 09:30 | _Assessment_: [Front-end](http://goo.gl/forms/8ntDdTu0OO9O2SNI3) (Ashley)    | Carriage House Classroom   |
 | 10:00 | _Lecture_: Overview of microbial ecology and tutorial dataset (Ashley)   | Carriage House Classroom   |
 | 10:30 | _Break_  | GO OUTSIDE!   |
-| 10:45 | [_Discussion/Group Exercise_: Experimental Design](In class discussion, no presentation) (Adina) <br> Scribe: Jin Choi   | Carriage House Classroom   |
+| 10:45 | _Discussion/Group Exercise_: Experimental Design (Adina) <br> Scribe: Jin Choi   | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:00 | [_Tutorial_: Introduction to the Shell and cloud computing with EC2 - INSERT LINK](INSERT LINK) [Handout](https://github.com/edamame-course/2016-tutorials/blob/master/HandoutsResources/UnixLinuxCommandReference.pdf)(Tracy) <br> Co-Instructor Jackson, Scribe: Taylor   | Carriage House Classroom   |
 | 14:30 | Break  | SUNSHINE! |

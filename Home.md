@@ -5,8 +5,8 @@ Explorations in Data Analysis for Metagenomic Advances in Microbial Ecology (EDA
 The 2016 workshop will be held at Kellogg Biological Station from 10-20 July, 2016.  We'll be opening for applications in mid-winter.  There will be a modest room and board AND workshop fee charged this year.
 
 ##Tutorials
-* Tutorials organized by [[Learning Goals|learning goals]] <br>
-* Tutorials organized by [[2016 Schedule|Schedule-EDAMAME-2016]]) <br>
+* Tutorials organized by Learning Goals - WIP <br>
+* Tutorials organized by [[2016 Schedule|Schedule-EDAMAME-2016]] <br>
 * Course [Etherpad](https://edamame2016.etherpad.mozilla.org/1)
 
 ***

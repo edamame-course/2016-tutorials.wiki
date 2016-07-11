@@ -44,7 +44,7 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Ashley)  <br> [Lecture](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_ComputingWorkflowsForBiologists.pdf)</br> <br> [Demo tutorial: Subsampling a large dataset}(https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md#ampliconsubsampling) </br>    | Carriage House Classroom   |
+| 09:00 | _Discussion/Lecture:_ [Computing workflows for biologists](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303) (Ashley)  <br> [Lecture](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_ComputingWorkflowsForBiologists.pdf)</br> <br> [Demo tutorial: Subsampling a large dataset](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md#ampliconsubsampling) </br>    | Carriage House Classroom   |
 | 09:30 | _Tutorial:_ Intro to [GitHub](https://github.com/edamame-course/Github/blob/master/Tutorial.md) (Jackson) <br> Co-Instructor: John, Scribe: Siobhan </br> | Carriage House Classroom   |
 | 10:30 | Break  | Carriage House Classroom   |
 | 11:00 | Continue with GitHub (John)<br> Co-Instructor: Jackson, Scribe: Siobhan </br>| Carriage House Classroom   |

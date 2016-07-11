@@ -51,7 +51,7 @@ Enjoy the summer solstice at the lake!
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | [_Lecture_: Overview of amplicon analysis](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-13-AM_Ashley_OverviewOfAmpliconAnalysis.pdf) (Ashley)<br> Co-Instructor: John, Scribe: Taylor </br> | Carriage House Classroom   |
 | 14:00 | [_Tutorial_: Quality checking your (Illumina) data - plus Automation](https://github.com/edamame-course/FastQC/blob/master/final/2016-06-22_FastQC_tutorial.md) (Siobhan) <br> Co-Instructor: Taylor, Scribe: Fan </br>  | Carriage House Classroom   |
-| 15:00 | [_Lecture_: Comparative and within-sample diversity](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_Diversity.pdf)(Ashley) <br> [Subsampling Exercise](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/SubSamplingExercise/SubsamplingExercise.md) </br> <br> Co-Instructor John, Scribe: Jackson </br> | Carriage House Classroom   |
+| 15:00 | [_Lecture_: Comparative and within-sample diversity](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_Diversity.pdf)(Ashley) <br> [Subsampling Exercise](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/SubSamplingExercise/SubsamplingExercise.md) </br> <br> [Diversity is not the answer preprint](https://drive.google.com/file/d/0B5sgmw8lmFPfUkdhSmYzdjk4T1U/view?usp=sharing)<br> Co-Instructor John, Scribe: Jackson </br> | Carriage House Classroom   |
 | 16:00 | _Break_  | Fresh air, coffee!   |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | Guest lecture Sarah Evans, Kellogg Biological Station | Carriage House Classroom   |

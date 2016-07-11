@@ -159,7 +159,7 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:30 | [_Group exercise:_ Concept maps] (Adina, Ashley) |  Carriage House Classroom |
+| 09:30 | [_Group exercise:_ Databases - INSERT LINK]() (Adina, Ashley) |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please|   |
 | 10:45 | _Group exercise_: Concept mapping] (Adina, Ashley)|  |
 | 12:00 | Lunch   | McCrary Dining Hall   |

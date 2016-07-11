@@ -54,7 +54,7 @@ Enjoy the summer solstice at the lake!
 | 15:00 | [_Lecture_: Comparative and within-sample diversity - INSERT LINK](INSERT LINK) (Ashley)<br> Co-Instructor John, Scribe: Jackson  | Carriage House Classroom   |
 | 16:00 | _Break_  | Fresh air, coffee!   |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | Guest lecture Shade or Howe or Evans | Carriage House Classroom   |
+| 20:00 | Guest lecture Sarah Evans, Kellogg Biological Station | Carriage House Classroom   |
 
 #### <a name="24"></a>  Wednesday 13 July 2016 -  Amplicon Festival Day!
 | Time       | Activity        | Location  |

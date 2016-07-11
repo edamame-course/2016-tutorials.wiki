@@ -34,7 +34,7 @@ Enjoy the summer solstice at the lake!
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:00 | [_Tutorial_: Introduction to the Shell and cloud computing with EC2](https://github.com/edamame-course/2016-tutorials/wiki/Intro-to-the-shell-and-cloud-computing) [Handout](https://github.com/edamame-course/2016-tutorials/blob/master/HandoutsResources/UnixLinuxCommandReference.pdf)(Tracy) <br> Co-Instructor Jackson, Scribe: Taylor   | Carriage House Classroom   |
 | 14:30 | Break  | SUNSHINE! |
-| 14:45 | [_Tutorial_: Transferring data to the AMI - INSERT LINK](INSERT LINK) (Tracy)<br> Co-Instructor Jackson, Scribe: Taylor  | Carriage House Classroom |
+| 14:45 | [_Tutorial_: Transferring data to the AMI](http://angus.readthedocs.io/en/2014/amazon/transfer-files-between-instance.html) (Tracy)<br> Co-Instructor Jackson, Scribe: Taylor  | Carriage House Classroom |
 | 15:15 | [_Tutorial_: Introduction to tmux - INSERT LINK](INSERT LINK) (Tracy)<br> Co-Instructor Siobhan, Scribe: Taylor | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Frolic in nature  |
 | 18:00 | Dinner  | McCrary Dining Hall   |

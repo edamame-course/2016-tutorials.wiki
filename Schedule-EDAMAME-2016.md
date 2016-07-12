@@ -98,7 +98,7 @@ Enjoy the summer solstice at the lake!
 | 15:45 | _Tutorial:_ Evaluating Assemblies (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Lecture:_ [Tracy Teal, Data Carpentry](datacarpentry.org) | Carriage House Classroom   |
+| 20:00 | _Lecture:_ Tracy Teal | Carriage House Classroom   |
 | 21:30 | Evening firepit | outside Carriage House   |
 
 

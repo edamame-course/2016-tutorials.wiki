@@ -35,7 +35,6 @@ Enjoy the summer solstice at the lake!
 | 13:00 | [_Tutorial_: Introduction to the Shell and cloud computing with EC2](https://github.com/edamame-course/2016-tutorials/wiki/Intro-to-the-shell-and-cloud-computing) [Handout](https://github.com/edamame-course/2016-tutorials/blob/master/HandoutsResources/UnixLinuxCommandReference.pdf)(Tracy) <br> Co-Instructor Jackson, Scribe: Taylor   | Carriage House Classroom   |
 | 14:30 | Break  | SUNSHINE! |
 | 14:45 | [_Tutorial_: Transferring data to the AMI](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md) (Tracy)<br> Co-Instructor Jackson, Scribe: Taylor  | Carriage House Classroom |
-| 15:15 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Tracy)<br> Co-Instructor Siobhan, Scribe: Taylor | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Frolic in nature  |
 | 18:00 | Dinner  | McCrary Dining Hall   |
 | 20:00 | Lightning get-to-know-you presentations | Carriage House Classroom   |
@@ -90,6 +89,7 @@ Enjoy the summer solstice at the lake!
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 09:00 | _Discussion:_ Metagenomics analyses and workflows (Adina)|
+| 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Tracy or Jackson)<br> Co-Instructor Siobhan, Scribe: Taylor | Carriage House Classroom   |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Tutorial:_ metaG sequencing preprocessing, quality control, and trimming (Jin Choi) |
 | 11:30 | _Tutorial:_  metaG assembly (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD   |

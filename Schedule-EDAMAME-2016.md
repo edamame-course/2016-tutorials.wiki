@@ -91,8 +91,8 @@ Enjoy the summer solstice at the lake!
 | 08:30 | _Discussion:_ Metagenomics analyses and workflows (Adina)|
 | 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Tracy or Jackson)<br> Co-Instructor Siobhan, Scribe: Taylor | Carriage House Classroom   |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Tutorial:_ [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md) (Jin Choi) |
-| 11:30 | _Tutorial:_  metaG assembly (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD   |
+| 10:45 | _Tutorial:_ [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md) (Jin Choi) |Carriage House Classroom   |
+| 11:30 | _Tutorial:_  [metaG assembly](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-assembly.md) (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD   |Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_ Continue: Counting abundances with mapped reads (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 15:45 | _Tutorial:_ Evaluating Assemblies (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
@@ -102,8 +102,8 @@ Enjoy the summer solstice at the lake!
 | 21:30 | Evening firepit | outside Carriage House   |
 
 
- #### <a name="27"></a> Saturday 16 July 2016 More Metagenome awesomeness
 
+ #### <a name="27"></a> Saturday 16 July 2016 More Metagenome awesomeness
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
@@ -113,6 +113,7 @@ Enjoy the summer solstice at the lake!
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:00 |  Break / Independent Study / Impromptu Awesomeness in Computing  | Hike! |
 | 18:00 | Dinner: Bell's Brewery or Arcadia | Meet outside McCrary Dining Hall to car pool  |
+
 
 
 #### <a name="28"></a> Sunday 17 July 2016

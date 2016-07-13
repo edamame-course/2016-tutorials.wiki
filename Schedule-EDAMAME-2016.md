@@ -58,7 +58,7 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00     | Breakfast | McCrary Dining Hall |
-| 09:00      | _Parallel Tutorials:_ [QIIME1] (https://github.com/edamame-course/Amplicon_Analysis/blob/master/final/2016-07-13-QIIME1.md) (Jackson and John) and [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss and Tracy) |  Terrace Room (QIIME) and Carriage House Classroom (mothur) |
+| 09:00      | _Parallel Tutorials:_ [QIIME0](https://github.com/edamame-course/Amplicon_Analysis/blob/master/final/QIIME0.md) and [QIIME1] (https://github.com/edamame-course/Amplicon_Analysis/blob/master/final/2016-07-13-QIIME1.md) (Jackson and John) and [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss and Tracy) |  Terrace Room (QIIME) and Carriage House Classroom (mothur) |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Tutorial:_ Continue amplicon analysis [QIIME2](https://github.com/edamame-course/Amplicon_Analysis/blob/master/final/2016-07-13-QIIME2.md) (Jackson and John) and [mothur](http://www.mothur.org/wiki/MiSeq_SOP) (Pat Schloss and Tracy) | Terrace Room (QIIME) and Carriage House Classroom (mothur)  |
 | 12:00 | Lunch   | McCrary Dining Hall   |

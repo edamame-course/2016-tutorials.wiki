@@ -73,7 +73,7 @@ Enjoy the summer solstice at the lake!
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
 | 08:30 | [_Lecture_: Comparative and within-sample diversity](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/2016-07-12_Ashley_Diversity.pdf)(Ashley) <br> [Subsampling Exercise](https://github.com/edamame-course/2016-tutorials/blob/master/lectures/SubSamplingExercise/SubsamplingExercise.md) </br> <br> [Diversity is not the answer preprint](https://peerj.com/preprints/2287)<br> Co-Instructor John, Scribe: Jackson </br> | Carriage House Classroom   |
-| 09:30 | _Tutorial:_ Introduction to ecological analysis in R [dataset here](https://github.com/edamame-course/2015-tutorials/blob/master/Jones_R_2015/EDAMAME2015jonesmaterials/otu_table_mc2_w_tax_even4711_CollapseReps_forR.txt) [map file here](https://github.com/edamame-course/2015-tutorials/blob/master/Jones_R_2015/EDAMAME2015jonesmaterials/Centralia_Collapsed_Map_forR.txt) (Stuart) <br> Co-Instructor Ashley; Scribe: John  |  Carriage House Classroom |
+| 09:30 | _Tutorial:_ Introduction to ecological analysis in R [Git clone repo for data files](https://github.com/edamame-course/Jones_R_Files)(Stuart) <br> Co-Instructor Ashley; Scribe: John  |  Carriage House Classroom |
 | 10:30 | _Break_  | Yes!  |
 |10:45 | _Tutorial:_ More R (Stuart) <br> Co-Instructor Ashley;  Scribe: John  | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |

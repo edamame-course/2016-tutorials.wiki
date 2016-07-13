@@ -103,7 +103,7 @@ Enjoy the summer solstice at the lake!
 
 
 
- #### <a name="27"></a> Saturday 16 July 2016 More Metagenome awesomeness
+#### <a name="27"></a> Saturday 16 July 2016 More Metagenome awesomeness
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |

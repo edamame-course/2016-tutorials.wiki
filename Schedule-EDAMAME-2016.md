@@ -91,7 +91,7 @@ Enjoy the summer solstice at the lake!
 | 08:30 | _Discussion:_ Metagenomics analyses and workflows (Adina)|
 | 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Tracy or Jackson)<br> Co-Instructor Siobhan, Scribe: Taylor | Carriage House Classroom   |
 | 10:30 | _Break_  | Tea and coffee, please   |
-| 10:45 | _Tutorial:_ metaG sequencing preprocessing, quality control, and trimming (Jin Choi) |
+| 10:45 | _Tutorial:_ [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md) (Jin Choi) |
 | 11:30 | _Tutorial:_  metaG assembly (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:15 | _Tutorial:_ Continue: Counting abundances with mapped reads (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |

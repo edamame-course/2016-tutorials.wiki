@@ -88,7 +88,7 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 08:30 | _Discussion:_ Metagenomics analyses and workflows (Adina)|
+| 08:30 | _Discussion:_ [Metagenomics analyses and workflows] (https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true) (Adina)|
 | 10:00 | [_Tutorial_: Introduction to tmux](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_tmux.md) (Tracy or Jackson)<br> Co-Instructor Siobhan, Scribe: Taylor | Carriage House Classroom   |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Presentation_: [Overview](https://github.com/edamame-course/Metagenome/blob/master/edamame_metagenomics_overview.pdf?raw=true), _Tutorial:_ [metaG sequencing preprocessing, quality control, and trimming](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-metaG-sequencing-preprocessing.md) (Jin Choi) |Carriage House Classroom   |

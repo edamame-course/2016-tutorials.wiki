@@ -98,7 +98,7 @@ Enjoy the summer solstice at the lake!
 | 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-counting-abundance-with-mapped-reads.md) (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
 | 17:00 |  _Lecture:_ Tracy Teal | Carriage House Classroom    |
-| 20:00 | Dinner  | Kalamazoooooooo |
+| 18:00 | Dinner  | Kalamazoooooooo |
 | 21:30 | Evening firepit | outside Carriage House   |
 
 

@@ -97,8 +97,8 @@ Enjoy the summer solstice at the lake!
 | 14:00 | _Tutorial:_ [Evaluating Assemblies](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-assessing-metagenome-assembly.md) (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 15:00 | _Tutorial:_ Continue: [Counting abundances with mapped reads](https://github.com/edamame-course/Metagenome/blob/master/2016-07-15-counting-abundance-with-mapped-reads.md) (Jin Choi) <br> Co-Instructor TBD, TBD, Scribe: TBD  | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Swim! |
-| 18:00 | Dinner  | McCrary Dining Hall   |
-| 20:00 | _Lecture:_ Tracy Teal | Carriage House Classroom   |
+| 17:00 |  _Lecture:_ Tracy Teal | Carriage House Classroom    |
+| 20:00 | Dinner  | Kalamazoooooooo |
 | 21:30 | Evening firepit | outside Carriage House   |
 
 

@@ -107,7 +107,7 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-Running_blast_from_command_line.md) (Tracy) <br> Co-Instructor Taylor, Scribe: Siobhan </br>   |  Carriage House Classroom |
+| 09:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) (Tracy) <br> Co-Instructor Taylor, Scribe: Siobhan </br>   |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
 | 10:45 | _Tutorial:_ Binning Assemblies (Fan Yang) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |

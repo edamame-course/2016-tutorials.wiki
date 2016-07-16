@@ -109,7 +109,7 @@ Enjoy the summer solstice at the lake!
 | 08:00 | Breakfast | Carriage House Classroom - no weekend breakfast at KBS |
 | 09:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) (Tracy) <br> Co-Instructor Taylor, Scribe: Siobhan </br>   |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
-| 10:45 | _Tutorial:_ Binning Assemblies (Fan Yang) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |
+| 10:45 | [_Tutorial:_ Binning Assemblies] (https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) (Fan Yang) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
 | 13:00 |  Break / Independent Study / Impromptu Awesomeness in Computing  | Hike! |
 | 18:00 | Dinner: Bell's Brewery or Arcadia | Meet outside McCrary Dining Hall to car pool  |

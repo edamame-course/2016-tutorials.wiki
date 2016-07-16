@@ -106,7 +106,7 @@ Enjoy the summer solstice at the lake!
 #### <a name="27"></a> Saturday 16 July 2016 More Metagenome awesomeness
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
-| 08:00 | Breakfast | McCrary Dining Hall |
+| 08:00 | Breakfast | Carriage House Classroom - no weekend breakfast at KBS |
 | 09:00 | [_Tutorials:_ Making and using local BLAST databases] (https://github.com/edamame-course/BLAST-tutorial/blob/master/running-BLAST.md) (Tracy) <br> Co-Instructor Taylor, Scribe: Siobhan </br>   |  Carriage House Classroom |
 | 10:30 | _Break_  | STRETCH  |
 | 10:45 | _Tutorial:_ Binning Assemblies (Fan Yang) <br> Co-Instructor TBD; Scribe: TBD| Carriage House Classroom  |

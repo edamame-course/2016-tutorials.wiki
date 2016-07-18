@@ -134,7 +134,7 @@ Enjoy the summer solstice at the lake!
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | [_Tutorial:_ Xander:  assembling targeted genes from metagenomes](https://github.com/edamame-course/Xander/blob/master/Xander.md) (Taylor) Co-instructor: Fan; Scribe: Siobhan | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:15 | _Tutorial:_ Advanced R:  [More ecological statistics and visualizations]() (Ashley) | Carriage House Classroom   |
+| 13:15 | _Tutorial:_ Advanced R:  [More ecological statistics and visualizations](https://github.com/ShadeLab/PAPER_LeeSorensen_inprep) (Ashley) | Carriage House Classroom   |
 | 15:00 | _Independent Study:_ TAs and instructors available | Carriage House Classroom   |
 | 16:00 | Afternoon Break   | Volleyball |
 | 18:00 | Dinner  | McCrary Dining Hall   |

@@ -145,8 +145,7 @@ Enjoy the summer solstice at the lake!
 | Time       | Activity        | Location  |
 | ------------- |:-------------:| :-----:|
 | 08:00 | Breakfast | McCrary Dining Hall |
-| 09:30 | Automated annotations and databases (Adina) |  Carriage House Classroom |
-| 10:00 | Demo/Tutorial: Using MG-RAST (Fan Yang) | Carriage House Classroom |
+| 09:30 | Fetching data from NCBI (Fan) |  Carriage House Classroom |
 | 10:30 | _Break_  | Tea and coffee, please   |
 | 10:45 | _Demo/lecture_: High Performance Computing (Pat Bills, [ICER](http://icer.msu.edu/)) | Carriage House Classroom  |
 | 12:00 | Lunch   | McCrary Dining Hall   |

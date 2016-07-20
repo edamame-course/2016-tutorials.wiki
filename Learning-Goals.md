@@ -1,4 +1,3 @@
-## THIS PAGE HAS BROKEN LINKS AND IS BEING UPDATED FROM 2015!  als 10 july 2016
 ##<a name="topic"></a>Tutorials Organized by Learning Goals
 * Computing literacy
  * [Shell] (https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-introduction_to_the_shell.md)
@@ -7,13 +6,19 @@
 * Cloud computing
     * [Amazon EC2 start-up](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Startup.md)
     * [File transfer to the EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md)
+    * [Getting started with the EC2 - from Angus](http://angus.readthedocs.io/en/2015/amazon/index.html)
+    * [Computing workflows for biologists - paper](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002303)
+
 * Microbial amplicon analysis
-    * [Assessing sequencing quality](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22_FastQC_tutorial.md)
+    * [Assessing sequencing quality with FastQC (bonus: intro to automation)](https://github.com/edamame-course/FastQC/blob/master/final/2016-06-22_FastQC_tutorial.md)
     * [Subsampling a large amplicon dataset for developing an analysis workflow](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-23-QIIME1.md#ampliconsubsampling)
-    * [QIIME workflow](https://github.com/edamame-course/Amplicon_Analysis/tree/master/final)
+    * [Firing up the QIIME AMI](https://github.com/edamame-course/Amplicon_Analysis/blob/master/final/QIIME0.md)
+    * [QIIME workflow overview](https://github.com/edamame-course/Amplicon_Analysis/blob/master/resources/QIIME_flow_chart_2016.pdf)
+    * [QIIME tutorial](https://github.com/edamame-course/Amplicon_Analysis/blob/master/final/2016-07-13-QIIME1.md)
     * [mothur workflow](http://www.mothur.org/wiki/MiSeq_SOP)
 * Microbial shotgun metagenome analysis 
-    * [Installing mg tools on the EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25_MetaGenome_Installation.md)    
+    * [Installing mg tools on the EC2](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25_MetaGenome_Installation.md)   
+ 
     * [Demo: using seqtk for subsampling a large metagenome dataset for developing an analysis workflow](https://github.com/edamame-course/2015-tutorials/blob/master/demos/Creating_SubSampled_mg_Data.sh)
     * [Quality Trimming](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-quality_trimming.md)
     * [Digital normalization](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-25-digital_normalization.md)

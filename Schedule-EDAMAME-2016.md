@@ -32,7 +32,7 @@ Enjoy the summer solstice at the lake!
 | 10:30 | _Break_  | GO OUTSIDE!   |
 | 10:45 | _Discussion/Group Exercise_: Experimental Design (Adina) <br> Scribe: Jin Choi   | Carriage House Classroom   |
 | 12:00 | Lunch   | McCrary Dining Hall   |
-| 13:00 | [_Tutorial_: Introduction to the Shell and cloud computing with EC2](https://github.com/edamame-course/2016-tutorials/wiki/Intro-to-the-shell-and-cloud-computing) [Handout](https://github.com/edamame-course/2016-tutorials/blob/master/HandoutsResources/UnixLinuxCommandReference.pdf)(Tracy) <br> Co-Instructor Jackson, Scribe: Taylor   | Carriage House Classroom   |
+| 13:00 | [_Tutorial_: Introduction to the Shell and cloud computing with EC2](https://github.com/edamame-course/2016-tutorials/blob/master/lectureOverview_ShellCloud.md) [Handout](https://github.com/edamame-course/2016-tutorials/blob/master/HandoutsResources/UnixLinuxCommandReference.pdf)(Tracy) <br> Co-Instructor Jackson, Scribe: Taylor   | Carriage House Classroom   |
 | 14:30 | Break  | SUNSHINE! |
 | 14:45 | [_Tutorial_: Transferring data to the AMI](https://github.com/edamame-course/2015-tutorials/blob/master/final/2015-06-22-EC2_Connection_FileTransfer.md) (Tracy)<br> Co-Instructor Jackson, Scribe: Taylor  | Carriage House Classroom |
 | 16:00 | Afternoon Break   | Frolic in nature  |
